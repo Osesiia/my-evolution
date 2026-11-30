@@ -1,60 +1,43 @@
-import './style.css'
-import heroImg from './assets/hero.png'
-import typescriptLogo from './assets/typescript.svg'
-import viteLogo from './assets/vite.svg'
-import { setupCounter } from './counter.ts'
+import './style.css';
 
 document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
-<section id="center">
-  <div class="hero">
-    <img src="${heroImg}" class="base" width="170" height="179">
-    <img src="${typescriptLogo}" class="framework" alt="TypeScript logo"/>
-    <img src="${viteLogo}" class="vite" alt="Vite logo" />
-  </div>
-  <div>
-    <h1>Get started</h1>
-    <p>Edit <code>src/main.ts</code> and save to test <code>HMR</code></p>
-  </div>
-  <button id="counter" type="button" class="counter"></button>
-</section>
+  <header>
+    <h2>✦ Моя саморегуляция</h2>
+  </header>
 
-<div class="ticks"></div>
+  <main>
+    <h1>Мой путь развития 💜</h1>
+    <p>Каждый маленький шаг приближает меня к цели.</p>
 
-<section id="next-steps">
-  <div id="docs">
-    <svg class="icon" role="presentation" aria-hidden="true"><use href="/icons.svg#documentation-icon"></use></svg>
-    <h2>Documentation</h2>
-    <p>Your questions, answered</p>
-    <ul>
-      <li>
-        <a href="https://vite.dev/" target="_blank">
-          <img class="logo" src="${viteLogo}" alt="" />
-          Explore Vite
-        </a>
-      </li>
-      <li>
-        <a href="https://www.typescriptlang.org" target="_blank">
-          <img class="button-icon" src="${typescriptLogo}" alt="">
-          Learn more
-        </a>
-      </li>
-    </ul>
-  </div>
-  <div id="social">
-    <svg class="icon" role="presentation" aria-hidden="true"><use href="/icons.svg#social-icon"></use></svg>
-    <h2>Connect with us</h2>
-    <p>Join the Vite community</p>
-    <ul>
-      <li><a href="https://github.com/vitejs/vite" target="_blank"><svg class="button-icon" role="presentation" aria-hidden="true"><use href="/icons.svg#github-icon"></use></svg>GitHub</a></li>
-      <li><a href="https://chat.vite.dev/" target="_blank"><svg class="button-icon" role="presentation" aria-hidden="true"><use href="/icons.svg#discord-icon"></use></svg>Discord</a></li>
-      <li><a href="https://x.com/vite_js" target="_blank"><svg class="button-icon" role="presentation" aria-hidden="true"><use href="/icons.svg#x-icon"></use></svg>X.com</a></li>
-      <li><a href="https://bsky.app/profile/vite.dev" target="_blank"><svg class="button-icon" role="presentation" aria-hidden="true"><use href="/icons.svg#bluesky-icon"></use></svg>Bluesky</a></li>
-    </ul>
-  </div>
-</section>
+    <section class="cards">
+      <article class="card">
+        <span>💻</span>
+        <h2>Программирование</h2>
+        <p>Мои навыки и проекты</p>
+      </article>
 
-<div class="ticks"></div>
-<section id="spacer"></section>
-`
+      <article class="card">
+        <span>🧠</span>
+        <h2>Психология</h2>
+        <p>Изучение себя и мозга</p>
+      </article>
 
-setupCounter(document.querySelector<HTMLButtonElement>('#counter')!)
+      <article class="card">
+        <span>🎨</span>
+        <h2>Увлечения</h2>
+        <p>Творчество и вдохновение</p>
+      </article>
+
+      <article class="card">
+        <span>📖</span>
+        <h2>Дневник</h2>
+        <p>Мои мысли и достижения</p>
+      </article>
+    </section>
+
+    <footer>
+      Не начинай заново. Продолжай с того места,
+      где остановилась.
+    </footer>
+  </main>
+`;
